@@ -19,11 +19,11 @@ I write about a range of topics, always aiming to bring fresh perspectives and v
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [tmux-message-bus: Giving Claude Code Instances a Mailbox](https://nikiforovall.blog/ai/2026/06/27/tmux-message-bus.html)
 - [scratch: Structured Scratchpads for Coding Agents](https://nikiforovall.blog/ai/2026/06/08/scratch.html)
 - [pi-otel: OpenTelemetry Tracing for the Pi Coding Agent](https://nikiforovall.blog/ai/productivity/2026/05/16/pi-otel.html)
 - [pi-kanban: A Workspace for the Pi Coding Agent](https://nikiforovall.blog/ai/productivity/2026/05/09/pi-kanban.html)
 - [Hangfire as an MCP Operations Pane for AI Agents](https://nikiforovall.blog/dotnet/ai/2026/05/02/hangfire-mcp-operations-pane.html)
-- [User-Managed Access &lpar;UMA&rpar; 2.0 Resource Sharing with Keycloak and .NET](https://nikiforovall.blog/dotnet/keycloak/2026/04/15/keycloak-uma-resource-sharing.html)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🫂 Social
