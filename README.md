@@ -19,11 +19,11 @@ I write about a range of topics, always aiming to bring fresh perspectives and v
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Claude Code Hub 1.0: Your Own Command Center](https://nikiforovall.blog/ai/2026/10/02/claude-code-hub-1-0.html)
 - [Redline: Claude Code Review with a Human in the Loop](https://nikiforovall.blog/ai/2026/09/13/redline.html)
 - [Headless Claude Code as a Building Block: Auditing Agent Instructions](https://nikiforovall.blog/ai/2026/08/23/headless-claude-code-in-agent-instructions-diagnoser.html)
 - [Waking Idle Agents: Event-Based Integrations with Claude Code Plugin Monitors](https://nikiforovall.blog/ai/2026/08/21/claude-code-plugin-monitors.html)
 - [Security Review in Claude Code - Lessons Learned](https://nikiforovall.blog/ai/2026/07/28/claude-code-security.html)
-- [The Browser Automation Ecosystem for AI Agents: CLIs, Cloud Browsers, and AI-Native QA](https://nikiforovall.blog/ai/2026/07/05/browser-automation-agents-ecosystem.html)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🫂 Social
